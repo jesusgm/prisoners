@@ -1,0 +1,58 @@
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem 1.2rem 1.2rem;
+  overflow-x: auto;
+}
+
+.meta,
+.note {
+  margin: 0 0 0.8rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.note {
+  margin: 0.8rem 0 0;
+}
+
+.label {
+  font-weight: 600;
+}
+
+.strong {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.number {
+  font-variant-numeric: tabular-nums;
+}
+
+.charts {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.figure {
+  margin: 0;
+}
+
+.figure figcaption {
+  margin-bottom: 0.6rem;
+}
+
+.figure h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.figure figcaption p {
+  margin: 0.15rem 0 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+  max-width: 62ch;
+}

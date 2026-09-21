@@ -1,0 +1,102 @@
+:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --border: #d8dce3;
+  --text: #1c2027;
+  --muted: #5b6472;
+  --accent: #2f6fdd;
+  --cooperate: #1f9254;
+  --defect: #c0392b;
+  --warning-bg: #fff4d6;
+  --warning-border: #e0b64a;
+  --error-bg: #fdecea;
+  --cell-bg: #eef2f8;
+
+  /* Gráficas: una sola serie (azul), rejilla y ejes recesivos. */
+  --chart-series-1: #2a78d6;
+  --chart-grid: #e1e0d9;
+  --chart-axis: #c3c2b7;
+  --chart-ink-muted: #898781;
+
+  color-scheme: light;
+}
+
+/* Modo oscuro: pasos propios para la superficie oscura, no un inverso automático. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --bg: #0f1012;
+    --surface: #191a1d;
+    --border: #2f3237;
+    --text: #e9eaec;
+    --muted: #9aa0a8;
+    --accent: #3987e5;
+    --cooperate: #37b87a;
+    --defect: #ef6f6c;
+    --warning-bg: #332b12;
+    --warning-border: #8a6f22;
+    --error-bg: #3a1f1d;
+    --cell-bg: #23262b;
+
+    --chart-series-1: #3987e5;
+    --chart-grid: #2c2c2a;
+    --chart-axis: #383835;
+    --chart-ink-muted: #898781;
+
+    color-scheme: dark;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 0.5rem;
+  line-height: 1.25;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.35rem 0.5rem;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.4rem 0.6rem;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+th {
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 0.85rem;
+}

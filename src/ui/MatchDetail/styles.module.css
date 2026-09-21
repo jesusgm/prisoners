@@ -1,0 +1,116 @@
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem 1.2rem 1.2rem;
+}
+
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.repetition {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.matrixWrapper {
+  overflow-x: auto;
+}
+
+.matrix th,
+.matrix td {
+  border-bottom: 1px solid var(--border);
+  text-align: center;
+  padding: 0.25rem;
+}
+
+.rowLabel {
+  text-align: left;
+  font-weight: 600;
+  color: var(--text);
+  position: sticky;
+  left: 0;
+  background: var(--surface);
+}
+
+.vertical {
+  font-size: 0.75rem;
+  max-width: 6rem;
+  white-space: normal;
+  text-align: center;
+}
+
+.cell {
+  width: 100%;
+  min-width: 3.2rem;
+  padding: 0.3rem 0.4rem;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  background: var(--cell-bg);
+  font-variant-numeric: tabular-nums;
+}
+
+.cell:hover {
+  border-color: var(--accent);
+}
+
+.selected {
+  background: var(--accent);
+  color: #fff;
+}
+
+.empty {
+  color: var(--muted);
+}
+
+.note {
+  margin: 0.6rem 0 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.detail {
+  margin-top: 1.2rem;
+  border-top: 1px solid var(--border);
+  padding-top: 1rem;
+}
+
+.score {
+  font-variant-numeric: tabular-nums;
+}
+
+.rounds {
+  max-height: 340px;
+  overflow-y: auto;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.rounds th {
+  position: sticky;
+  top: 0;
+  background: var(--surface);
+}
+
+.cooperate {
+  color: var(--cooperate);
+  font-weight: 700;
+}
+
+.defect {
+  color: var(--defect);
+  font-weight: 700;
+}
+
+.noise {
+  margin-left: 0.3rem;
+  font-size: 0.75rem;
+}

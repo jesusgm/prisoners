@@ -1,0 +1,20 @@
+{
+  "rounds": { "mode": "fixed", "n": 200 },
+  "payoff": { "T": 5, "R": 3, "P": 1, "S": 0 },
+  "noise": 0,
+  "seed": 42,
+  "repetitions": 1,
+  "includeSelfPlay": false,
+  "knownHorizon": false,
+  "players": [
+    { "strategy": "always-cooperate" },
+    { "strategy": "always-defect" },
+    { "strategy": "tit-for-tat", "params": { "forgiveness": 0 } },
+    { "strategy": "tit-for-tat", "params": { "forgiveness": 0.1 } },
+    { "strategy": "tit-for-two-tats" },
+    { "strategy": "grudger" },
+    { "strategy": "pavlov" },
+    { "strategy": "prober" },
+    { "strategy": "random", "params": { "pCooperate": 0.5 } }
+  ]
+}
