@@ -73,7 +73,7 @@ const truncate = (text: string, max: number) =>
 const percent = (rate: number) => `${(rate * 100).toFixed(1)} %`
 
 /** Ancho real del contenedor, para dibujar el SVG a escala 1:1 (1 unidad = 1 px). */
-function useContainerWidth(fallback: number): [RefObject<HTMLDivElement>, number] {
+function useContainerWidth(fallback: number): [RefObject<HTMLDivElement | null>, number] {
   const ref = useRef<HTMLDivElement>(null)
   const [width, setWidth] = useState(fallback)
 
@@ -91,7 +91,7 @@ function useContainerWidth(fallback: number): [RefObject<HTMLDivElement>, number
 }
 
 interface PlotProps {
-  containerRef: RefObject<HTMLDivElement>
+  containerRef: RefObject<HTMLDivElement | null>
   width: number
   height: number
   tip: Tip | null
